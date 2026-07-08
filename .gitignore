@@ -1,0 +1,18 @@
+# Uploads directory
+uploads/*/
+
+# Config files with sensitive data
+config/connection.php
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# PHP
+*.log

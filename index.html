@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KUSOMA NA RAPH - ONLINE LIBRARY</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>📚 KUSOMA NA RAPH</h1>
+            <p class="subtitle">Digital Learning Resources Hub</p>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="#library">Library</a>
+                <a href="feedback.php">Feedback</a>
+                <a href="login.php">Student Login</a>
+                <a href="admin/login.php">Admin Login</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Welcome to Your Digital Library</h2>
+            <p>Access learning materials from First Year to Fourth Year</p>
+            <button onclick="document.getElementById('library').scrollIntoView({behavior: 'smooth'})">Browse Library</button>
+        </div>
+    </section>
+
+    <section class="years" id="library">
+        <h2 style="width: 100%; text-align: center; margin-bottom: 30px;">Select Your Year Level</h2>
+        
+        <div class="card">
+            <h3>🎓 First Year</h3>
+            <p>Foundation courses and introductory materials</p>
+            <a href="downloads.php?year=1">Open Library</a>
+        </div>
+
+        <div class="card">
+            <h3>📖 Second Year</h3>
+            <p>Intermediate concepts and core subjects</p>
+            <a href="downloads.php?year=2">Open Library</a>
+        </div>
+
+        <div class="card">
+            <h3>✏️ Third Year</h3>
+            <p>Advanced topics and specialization</p>
+            <a href="downloads.php?year=3">Open Library</a>
+        </div>
+
+        <div class="card">
+            <h3>🏆 Fourth Year</h3>
+            <p>Final year and capstone materials</p>
+            <a href="downloads.php?year=4">Open Library</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Kusoma na Raph - Online Library System. All rights reserved.</p>
+    </footer>
+</body>
+</html>
